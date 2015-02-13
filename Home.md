@@ -1,6 +1,6 @@
 Welcome to the EvohomeTemperatureSensor wiki!
 
-https://cloud.githubusercontent.com/assets/7551533/6181664/53100386-b32e-11e4-83c8-3821f05b7357.png
+![evohome TRV (yellow) vs room (purple) sensor comparison](https://cloud.githubusercontent.com/assets/7551533/6181664/53100386-b32e-11e4-83c8-3821f05b7357.png)
 
 TRV sensor in yellow new sensor in purple. It may look like the system heats up quicker with the internal sensor but actually the opposite is true. This is because the radiator heats the surrounding area including the TRV sensor which can then report 2 or more degrees over the actual room temperature depending on how long the radiator is on for. The sensor is not covered or boxed in so it could actually be a lot worse than this. Eventually the room temperature and the TRV sensor even out but it takes longer when using the TRV sensor than the room sensor (as compared with a 3rd device).
 
