@@ -1,5 +1,9 @@
 Welcome to the EvohomeTemperatureSensor wiki!
 
+https://cloud.githubusercontent.com/assets/7551533/6181664/53100386-b32e-11e4-83c8-3821f05b7357.png
+
+TRV sensor in yellow new sensor in purple. It may look like the system heats up quicker with the internal sensor but actually the opposite is true. This is because the radiator heats the surrounding area including the TRV sensor which can then report 2 or more degrees over the actual room temperature depending on how long the radiator is on for. The sensor is not covered or boxed in so it could actually be a lot worse than this. Eventually the room temperature and the TRV sensor even out but it takes longer when using the TRV sensor than the room sensor (as compared with a 3rd device).
+
 In conjunction with a DHT22 this creates an evohome compatible temperature sensor. There is also support for a bind button if required (uncomment POBIND to trigger a one off power on bind message). This sketch can also serve as a template for creation of an evohome compatible wireless device. 
 
 You will require an RFBee, a DHT22 and an optional tactile button to trigger the binding message. The DHT22 is connected left to right +3.3v PD4 N/C GND a pull up resistor of 10k is recommended from PD4 to +3.3v. The optional tactile button connects between PB0 (PCINT0) and GND. The internal pull up is used but I have added a 1k resistor between the switch and GND to limit the output current if the pin is incorrectly set to output. The pins can be reconfigured in the sketch but please be aware Arduino pin numbers are not the same as the Atmega pin names. The pin change interrupt would also need to be reconfigured appropriately. There are also some serial debugging messages which are provided by uncommenting the DEBUG definition.
